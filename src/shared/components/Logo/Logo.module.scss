@@ -1,0 +1,45 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.mark {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: end;
+  gap: 2px;
+  width: 26px;
+  height: 26px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid var(--ink);
+
+  i {
+    display: block;
+    border-radius: 1px;
+    background: var(--green);
+
+    &:nth-child(1) {
+      height: 18px;
+    }
+
+    &:nth-child(2) {
+      height: 22px;
+      background: var(--stamp);
+      transform: rotate(8deg);
+      transform-origin: bottom;
+    }
+
+    &:nth-child(3) {
+      height: 15px;
+      background: var(--ink);
+    }
+  }
+}
